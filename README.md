@@ -6,16 +6,22 @@
   <img alt="Hello! I'm Sixty-66 — bioinformatics, biomedical data science, and scientific machine learning." src="./assets/hello-light.svg" width="100%">
 </picture>
 
-Hi, I'm 66! 👋
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-5078A4?style=flat&amp;logo=python&amp;logoColor=white" height="22"/>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-5479B3?style=flat&amp;logo=pytorch&amp;logoColor=white" height="22"/>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-3E7790?style=flat&amp;logo=scikitlearn&amp;logoColor=white" height="22"/>
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-7266AE?style=flat&amp;logo=pandas&amp;logoColor=white" height="22"/>
+  <img alt="SQL" src="./assets/badge-sql.svg" height="22"/>
+  <img alt="R" src="https://img.shields.io/badge/R-467F7B?style=flat&amp;logo=r&amp;logoColor=white" height="22"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-5D6D82?style=flat&amp;logo=git&amp;logoColor=white" height="22"/>
+</p>
 
-### 🧪 What I work on
+## 🧬 Research Interests
 
-- **AI for Science** — scientific ML, materials and process modeling, and experiment design.
-- **Applied ML & Data Analysis** — data analysis, AutoML, model evaluation, and reproducible pipelines.
-- **Deep Learning & Computer Vision** — neural networks, image recognition, and medical image segmentation.
-- **Computational Biology** — genomics, biomedical data, and scientific workflows.
-
-**Usually coding with:** `Python` `PyTorch` `scikit-learn` `pandas` `SQL` `R` `Git`
+- **AI for Science** — materials and process modeling, and experiment design.
+- **Bioinformatics** — genomics, computational biology, and scientific workflows.
+- **Biomedical Data Science** — biomedical data analysis, medical image segmentation, and reproducible pipelines.
+- **Scientific Machine Learning** — applied ML, AutoML, model evaluation, deep learning, and computer vision.
 
 ### 🌿 A little about me
 
