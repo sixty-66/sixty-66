@@ -31,10 +31,6 @@ I studied **Bioengineering at Southeast University (B.Eng.)** and **Biomedical E
 
 I'm always exploring projects in **AI for Science, LLM-powered apps, and computer vision**.
 
-I've also contributed to a few open-source projects, including:
-
-[**Mol\***](https://github.com/molstar/molstar) · [**nnU-Net**](https://github.com/MIC-DKFZ/nnUNet) · [**ToolUniverse**](https://github.com/mims-harvard/ToolUniverse) · [**SeqKit**](https://github.com/shenwei356/seqkit) · [**polars-bio**](https://github.com/biodatageeks/polars-bio) ……
-
 ### ✍️ Notes & writing
 
 Sometimes I share what I've learned on [**CSDN**](https://blog.csdn.net/Pu847044653).
